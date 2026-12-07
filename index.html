@@ -560,8 +560,8 @@
       <p class="hero-desc">
         20+ years building backend platforms in mission-critical, regulated domains.
         Currently architecting a multi-country compliance platform running in
-        <strong>25 countries</strong> with <strong>10+ regulatory regimes</strong> in
-        production, where an error in the tax calculation engine is a compliance failure,
+        <strong>25+ countries</strong> and roughly <strong>196,000 sites</strong>, with
+        <strong>10+ regulatory regimes</strong> in production, where an error in the tax calculation engine is a compliance failure,
         not a bug report. Based in Brazil (UTC-3).
       </p>
       <div class="hero-cta">
@@ -585,7 +585,7 @@
       <span class="stat-label">Years of Experience</span>
     </div>
     <div class="stat-item fade-in">
-      <span class="stat-value" data-target="25">25</span>
+      <span class="stat-value" data-target="25" data-suffix="+">25+</span>
       <span class="stat-label">Countries Served</span>
     </div>
     <div class="stat-item fade-in">
@@ -620,7 +620,7 @@
           matter more than raw throughput</strong>.
         </p>
         <p>
-          I own the architectural direction of that platform — <strong>25 countries</strong>
+          I own the architectural direction of that platform — <strong>25+ countries</strong>
           across LATAM, EMEA, and Asia, <strong>10+ regulatory regimes</strong> in
           production, an estimated 3.9+ million transactions per day in aggregate. API
           standardization and modular refactoring delivered a 50% gain in
@@ -763,7 +763,7 @@
         <span class="project-flagship">agent orchestration · human-in-the-loop</span>
         <h3>tax-research-copilot</h3>
         <p>
-          A multi-step research assistant for Brazil's consumption tax reform, built as a
+          Solo-built project. A multi-step research assistant for Brazil's consumption tax reform, built as a
           5-node LangGraph state graph — Planner → Researcher → Critic → Evaluator →
           Report Generator — checkpointed in PostgreSQL, so a pause for human review
           survives a process restart instead of losing the run. The Evaluator aggregates
@@ -799,12 +799,12 @@
         <span class="project-flagship">eval-first RAG</span>
         <h3>ncm-classifier-ai</h3>
         <p>
-          A RAG pipeline that classifies Brazilian products into 8-digit NCM fiscal
+          Solo-built project. A RAG pipeline that classifies Brazilian products into 8-digit NCM fiscal
           codes, grounded on the official TIPI table. Built eval-first: every
           architectural change is gated by a measured eval delta across accuracy,
           calibration, latency, and cost, including the changes that did not work.
           Current numbers: <strong>71.7% top-1 and 75.7% top-3 on a 350-case evaluation
-          set</strong>, ~2.1s median latency, R$0.000221 per classification — about 450x
+          set</strong>, ~2.1s median latency, R$0.000221 per classification (estimate from 2 measured calls), about 450x
           under the project's own cost budget. A deterministic verification gate, not a
           second LLM call, catches invalid output before it reaches the caller. Replacing
           a misleading confidence metric with a Platt-scaled top1–top2 margin brought
@@ -839,7 +839,7 @@
         <span class="project-flagship">event-driven microservices</span>
         <h3>easydora</h3>
         <p>
-          A polyglot, event-driven e-commerce system built in Go, Spring Boot, FastAPI,
+          Solo-built project. A polyglot, event-driven e-commerce system built in Go, Spring Boot, FastAPI,
           and SvelteKit, each used where it fits the workload. Every cross-service
           interaction flows through RabbitMQ topic exchanges; the Outbox Pattern
           guarantees an event is never silently lost; event contracts are validated
@@ -878,7 +878,7 @@
         <span class="project-flagship">container-first · multi-cloud</span>
         <h3>SmartCondo</h3>
         <p>
-          A full-stack condominium administration platform, with ASP.NET Core 8 (REST +
+          Solo-built project. A full-stack condominium administration platform, with ASP.NET Core 8 (REST +
           GraphQL via HotChocolate) on the backend, React 19 + TypeScript PWA on the
           frontend, PostgreSQL behind EF Core. It demonstrates my primary .NET application
           stack end to end. The same Docker image deploys unmodified to Azure Container
@@ -961,7 +961,7 @@
         <div class="timeline-company">Oracle</div>
         <div class="timeline-period">Jul 2021 – Present</div>
         <p class="timeline-desc">
-          Architectural authority for a multi-country compliance platform spanning 25
+          Architectural authority for a multi-country compliance platform spanning 25+
           countries and 10+ regulatory regimes — reviewing critical design decisions and
           staying hands-on in core backend components. The multi-country core cut
           new-country rollout time from 6 to 3 months. Set design-review and
@@ -969,16 +969,17 @@
           it, and mentored engineers and interns on that team; also work ad hoc with two EMEA teams on
           cross-country architecture. Led a full redesign of an 8-year legacy fiscal
           interface into modular JavaScript, driven by Brazil's tax reform, with
-          production rollout in Brazil in 3 months and native support for Windows,
-          Linux, and Android — including proving, on my own initiative, that country-specific .NET
+          the first Brazil version in about 5 months (7 estimated), in production with customers
+          since May 2026, and native support for Windows, Linux, and Android — including proving, on my own initiative, that country-specific .NET
           logic can run on Android against the JavaScript core via an embedded V8 engine.
-          Delivered LGPD data-privacy controls in the .NET core and built 540+
-          automated unit tests enforced in the release pipeline.
+          Delivered LGPD data-privacy controls in the .NET core and built 1,300+
+          unit tests across the JavaScript and .NET codebases, with the JavaScript suite
+          gated by coverage thresholds in the release pipeline.
         </p>
         <div class="timeline-achievements">
           <span class="achievement-badge">↑ 50% transaction performance</span>
           <span class="achievement-badge">↓ 40% production incidents</span>
-          <span class="achievement-badge">25 countries · 10+ regimes</span>
+          <span class="achievement-badge">25+ countries · 10+ regimes</span>
           <span class="achievement-badge">6 → 3 months rollout</span>
         </div>
       </div>
@@ -991,7 +992,7 @@
           Led the architectural transformation of Brazil's fiscal system, from a legacy
           codebase into the foundation of today's multi-country platform, in a highly
           regulated environment. The current country implementations were derived from
-          this codebase and now support 25 countries. Built the platform's original
+          this codebase and now support 25+ countries. Built the platform's original
           .NET Framework core from scratch, in production 8+ years, and the LATAM
           team's internal Jenkins release platform (self-service releases,
           automated daily builds).
